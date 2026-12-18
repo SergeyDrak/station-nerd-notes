@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://station-nerd-notes.pages.dev/sitemap.xml
